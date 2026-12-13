@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="TOOLWORKS — 969 tools from TTB and All4ONE in one searchable index. Both stay their own projects." width="100%">
+  <img src="assets/readme/card.svg" alt="TOOLWORKS: 969 tools from TTB and All4ONE in one searchable index. Both stay their own projects." width="100%">
 </p>
 <!-- visual:end -->
 
